@@ -1,5 +1,8 @@
 # AlphaLens — AI Investment Research Agent
 
+**Live Demo (Frontend):** [Deploying to Vercel...]
+**Live API (Backend):** [Deploying to Render...]
+
 AlphaLens takes a company name or ticker and produces an institutional-style
 investment report — business model, financial health, industry position,
 competitive benchmarking, valuation, growth potential, risk analysis, and a
@@ -90,6 +93,34 @@ generated report. Visit **Analysis** in the nav bar to see your history.
 **Rotate/revoke that key at openrouter.ai and never include a real `.env`
 file in anything you share** — only commit `.env.example`. `.gitignore`
 already excludes `backend/.env` and `backend/data/`.
+
+---
+
+## Deployment Guide
+
+### 1. Backend (Render)
+1. Go to [Render](https://render.com/) and create a new **Web Service**.
+2. Connect your GitHub repository.
+3. Configure the service:
+   - **Root Directory:** `backend`
+   - **Build Command:** `npm install`
+   - **Start Command:** `npm start`
+4. Add the following **Environment Variables**:
+   - `LLM_PROVIDER`: `openrouter` (or your chosen provider)
+   - `OPENROUTER_API_KEY`: Your API key
+5. Deploy the service. Note the deployed URL (e.g., `https://alphalens-backend.onrender.com`).
+
+*Note: Since this uses a local SQLite database, Render's free tier (ephemeral storage) will wipe the database on every redeploy or spin-down. For persistent storage on Render, attach a persistent disk (paid) or migrate to a managed PostgreSQL database.*
+
+### 2. Frontend (Vercel)
+1. Go to [Vercel](https://vercel.com/) and click **Add New Project**.
+2. Import your GitHub repository.
+3. Leave the Framework Preset as **Vite** (Vercel will auto-detect this).
+4. Add the following **Environment Variable**:
+   - `VITE_API_BASE_URL`: The URL of your Render backend (e.g., `https://alphalens-backend.onrender.com`).
+5. Click **Deploy**.
+
+Once both are deployed, update the live links at the top of this README.
 
 ---
 
@@ -269,13 +300,14 @@ successfully during development and are visible in the Analysis history.
 - **Code-split the frontend bundle** — recharts + framer-motion currently
   push the production bundle over Vite's 500kb chunk-size warning threshold.
 
-## AI usage disclosure
+## AI usage disclosure & LLM Development Journal
 
 This project was built with heavy, deliberate use of an AI coding
-assistant (Claude Code) as a pair-programmer and reference — per the
+assistant as a pair-programmer and reference — per the
 assignment's own instructions, which explicitly permit and reward this as
 long as the author can explain every part of it. A full technical deep-dive
 of the codebase (architecture, every file's purpose, the exact LangGraph
 data flow, API contracts, and an interview-prep Q&A section) is included
-separately for that purpose. The full chat session transcript is available
-on request for the bonus points mentioned in the assignment.
+separately for that purpose. 
+
+**Development Logs**: For a transparent view into the process, refer to the [LLM Development Journal](./LLM_Development_Journal.md), which documents the full build process, prompts, and debugging steps taken alongside the AI assistant.

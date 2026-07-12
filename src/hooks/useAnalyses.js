@@ -19,7 +19,7 @@ export const useAnalyses = (limit = 100) => {
                 if (!cancelled) setAnalyses(data);
             })
             .catch(() => {
-                if (!cancelled) setError('Could not load analysis history. Is the backend running on port 5001?');
+                if (!cancelled) setError(`Could not connect to backend at ${API_BASE_URL}`);
             })
             .finally(() => {
                 if (!cancelled) setLoading(false);
