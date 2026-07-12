@@ -1,0 +1,80 @@
+export const mockCompanies = {
+  "apple": {
+    ticker: "AAPL",
+    name: "Apple Inc.",
+    sector: "Technology • Consumer Electronics",
+    confidence: "89%",
+    recommendation: "INVEST",
+    strengths: ["Brand Loyalty", "High Margins", "Ecosystem"],
+    risks: ["Market Saturation", "Supply Chain"],
+    logoColor: "from-gray-500/30 to-slate-700/10",
+    logoBorder: "border-gray-500/20",
+    recColor: "text-green-400 bg-green-500/10 border-green-500/20",
+    recDot: "bg-green-400"
+  },
+  "tesla": {
+    ticker: "TSLA",
+    name: "Tesla, Inc.",
+    sector: "Automotive • Clean Energy",
+    confidence: "71%",
+    recommendation: "DON'T INVEST",
+    strengths: ["EV Dominance", "Innovation", "Charging Network"],
+    risks: ["High Valuation", "Competition"],
+    logoColor: "from-red-500/30 to-rose-600/10",
+    logoBorder: "border-red-500/20",
+    recColor: "text-red-400 bg-red-500/10 border-red-500/20",
+    recDot: "bg-red-400"
+  },
+  "nvidia": {
+    ticker: "NVDA",
+    name: "NVIDIA Corp",
+    sector: "Technology • Semiconductor",
+    confidence: "92%",
+    recommendation: "INVEST",
+    strengths: ["Revenue Growth", "Healthy Cash Flow", "Industry Leader"],
+    risks: ["High Valuation", "Competition"],
+    logoColor: "from-blue-500/30 to-blue-600/10",
+    logoBorder: "border-blue-500/20",
+    recColor: "text-green-400 bg-green-500/10 border-green-500/20",
+    recDot: "bg-green-400"
+  },
+  "microsoft": {
+    ticker: "MSFT",
+    name: "Microsoft Corp",
+    sector: "Technology • Software",
+    confidence: "95%",
+    recommendation: "INVEST",
+    strengths: ["Cloud Growth", "Recurring Revenue", "AI Integration"],
+    risks: ["Regulatory Scrutiny", "Macro Weakness"],
+    logoColor: "from-blue-400/30 to-cyan-500/10",
+    logoBorder: "border-cyan-500/20",
+    recColor: "text-green-400 bg-green-500/10 border-green-500/20",
+    recDot: "bg-green-400"
+  },
+  "amazon": {
+    ticker: "AMZN",
+    name: "Amazon.com, Inc.",
+    sector: "Consumer Cyclical • E-Commerce",
+    confidence: "85%",
+    recommendation: "INVEST",
+    strengths: ["AWS Profitability", "Logistics Moat", "Prime Membership"],
+    risks: ["Retail Margins", "Labor Costs"],
+    logoColor: "from-orange-500/30 to-yellow-600/10",
+    logoBorder: "border-orange-500/20",
+    recColor: "text-green-400 bg-green-500/10 border-green-500/20",
+    recDot: "bg-green-400"
+  },
+  "meta": {
+    ticker: "META",
+    name: "Meta Platforms",
+    sector: "Communication Services • Internet",
+    confidence: "82%",
+    recommendation: "INVEST",
+    strengths: ["Ad Revenue", "User Base", "Efficiency"],
+    risks: ["Reality Labs Burn", "Regulatory"],
+    logoColor: "from-blue-600/30 to-indigo-600/10",
+    logoBorder: "border-blue-600/20",
+    recColor: "text-green-400 bg-green-500/10 border-green-500/20",
+    recDot: "bg-green-400"
+  }
+};
