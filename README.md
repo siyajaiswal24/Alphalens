@@ -1,7 +1,6 @@
 # AlphaLens — AI Investment Research Agent
 
-**Live Demo (Frontend):** [Deploying to Vercel...]
-**Live API (Backend):** [Deploying to Render...]
+**Live Demo:** https://alphalens-seven.vercel.app/
 
 AlphaLens takes a company name or ticker and produces an institutional-style
 investment report — business model, financial health, industry position,
